@@ -1,0 +1,34 @@
+[
+    {
+        "name": "Harold",
+        "section": "11B",
+        "spanish_note": 100,
+        "english_note": 100,
+        "social_note": 100,
+        "sciences_note": 100
+    },
+    {
+        "name": "Lauren",
+        "section": "11A",
+        "spanish_note": 80,
+        "english_note": 60,
+        "social_note": 40,
+        "sciences_note": 50
+    },
+    {
+        "name": "Carlos",
+        "section": "7B",
+        "spanish_note": 50,
+        "english_note": 50,
+        "social_note": 50,
+        "sciences_note": 50
+    },
+    {
+        "name": "Estefano",
+        "section": "10C",
+        "spanish_note": 9,
+        "english_note": 96,
+        "social_note": 95,
+        "sciences_note": 94
+    }
+]
