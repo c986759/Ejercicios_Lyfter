@@ -1,6 +1,6 @@
 import json
 import os
-from data.save_student_list import save_student_list
+from actions.save_student_list import save_student_list
 
 
 def load_json_file(file_path):

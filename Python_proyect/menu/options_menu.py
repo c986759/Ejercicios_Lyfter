@@ -9,6 +9,7 @@ def menu_items():
         "Top 3 students with the best average grade",
         "View the average grade for all students",
         "View students who failed",
+        "Export current information to a CSV file",
         "Exit",
     ]
 

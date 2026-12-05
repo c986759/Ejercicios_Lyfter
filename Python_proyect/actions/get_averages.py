@@ -50,3 +50,21 @@ def get_top_three_averages(student_list):
     except Exception as error:
         print(f"Error getting top three averages: {error}")
         return []
+
+
+def calculate_all_class_averages(student_list):
+    """Returns the top 3 students with the highest average grades."""
+    try:
+        all_averages = calculate_all_averages(student_list)
+
+        if not student_list:
+            return []
+
+        # Sum all student averages and divide by the total number of students
+        total_sum = sum(student["average"] for student in all_averages)
+        class_average = total_sum / len(all_averages)
+        return class_average
+
+    except Exception as error:
+        print(f"Error getting all class avg: {error}")
+        return []

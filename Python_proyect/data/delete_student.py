@@ -1,4 +1,4 @@
-from data.search_student import search_student
+from actions.search_student import search_student
 
 
 def delete_student(student_list):
@@ -55,7 +55,7 @@ def delete_student(student_list):
         print(
             f"Student '{target_name}' in section '{target_section}' was removed from the list."
         )
-        input("Press Enter to continue...")
+
         return updated_list
 
     except KeyError as error:

@@ -1,7 +1,7 @@
 from actions.nom_empty_or_number import get_non_empty_text
 from actions.valid_note_range import define_int_in_range
 from actions.get_valid_section import get_valid_section
-from data.search_student import search_student
+from actions.search_student import search_student
 
 
 # Collect a single new Student dictionary from user input.
@@ -33,20 +33,20 @@ def create_student_record(student_list):
             return None
 
         student["spanish_note"] = define_int_in_range(
-            "Enter the grade for the following course: Spanish (1 to 100): ", 1, 100
+            "Enter the grade for the following course: Spanish (0 to 100): ", 0, 100
         )
         student["english_note"] = define_int_in_range(
-            "Enter the grade for the following course: English (1 to 100): ", 1, 100
+            "Enter the grade for the following course: English (0 to 100): ", 0, 100
         )
         student["social_note"] = define_int_in_range(
-            "Enter the grade for the following course: Social Studies (1 to 100): ",
-            1,
+            "Enter the grade for the following course: Social Studies (0 to 100): ",
+            0,
             100,
         )
         student["sciences_note"] = define_int_in_range(
-            "Enter the grade for the following course: Sciences (1 to 100): ", 1, 100
+            "Enter the grade for the following course: Sciences (0 to 100): ", 0, 100
         )
-
+        print(f"The new student {student['name']} was created successfully")
         return student
 
     except KeyError as error:
