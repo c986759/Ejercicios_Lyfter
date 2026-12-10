@@ -1,7 +1,8 @@
 def menu_items():
-    # opciones disponibles del menu()
+    # available menu options()
     current_option = 0
     options_menu_student = [
+        "Load student list from CSV file",
         "Search for a student",
         "Enter new student data",
         "Delete student",

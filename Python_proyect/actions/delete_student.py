@@ -17,6 +17,7 @@ def delete_student(student_list):
 
         if not existing_student:
             print("Student was not found. Nothing to delete.")
+            input("Press Enter to continue...")
             return None
 
         # Extract the validated name and section from the returned list
